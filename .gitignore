@@ -1,0 +1,15 @@
+# hermes-agent submodule - see: https://github.com/jackhe183/hermes-agent
+hermes-agent/
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
